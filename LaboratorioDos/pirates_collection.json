@@ -1,0 +1,53 @@
+{
+  "info": {
+    "name": "Sistema de los 7 Mares - Pirates API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Crear pirata",
+      "request": {
+        "method": "POST",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Monkey D. Luffy\",\n  \"bounty\": 3000000000.0,\n  \"crew\": \"Sombrero de Paja\",\n  \"isAlive\": true\n}"
+        },
+        "url": {"raw": "http://localhost:8080/api/pirates", "host": ["localhost"], "port": "8080", "path": ["api","pirates"]}
+      }
+    },
+    {
+      "name": "Obtener todos",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/api/pirates", "host": ["localhost"], "port": "8080", "path": ["api","pirates"]}
+      }
+    },
+    {
+      "name": "Obtener por ID",
+      "request": {
+        "method": "GET",
+        "url": {"raw": "http://localhost:8080/api/pirates/:id", "host": ["localhost"], "port": "8080", "path": ["api","pirates",":id"], "variable": [{"key": "id", "value": ""}]}
+      }
+    },
+    {
+      "name": "Actualizar pirata",
+      "request": {
+        "method": "PUT",
+        "header": [{"key": "Content-Type", "value": "application/json"}],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Monkey D. Luffy\",\n  \"bounty\": 5000000000.0,\n  \"crew\": \"Sombrero de Paja\",\n  \"isAlive\": true\n}"
+        },
+        "url": {"raw": "http://localhost:8080/api/pirates/:id", "host": ["localhost"], "port": "8080", "path": ["api","pirates",":id"], "variable": [{"key": "id", "value": ""}]}
+      }
+    },
+    {
+      "name": "Eliminar pirata",
+      "request": {
+        "method": "DELETE",
+        "url": {"raw": "http://localhost:8080/api/pirates/:id", "host": ["localhost"], "port": "8080", "path": ["api","pirates",":id"], "variable": [{"key": "id", "value": ""}]}
+      }
+    }
+  ]
+}
